@@ -1,0 +1,13 @@
+# Paste this into TrueNAS Scale: Apps -> Discover Apps -> Custom App -> Install via YAML.
+services:
+  fog-signal-kiosk:
+    image: ghcr.io/talunjames/rudder:latest
+    container_name: fog-signal-kiosk
+    restart: unless-stopped
+    ports:
+      # host:container — open the kiosk at http://<truenas-ip>:8080
+      - "8080:80"
+    # Optional: swap the per-show jurisdiction data without rebuilding the image.
+    # Drop your file on the NAS, then uncomment and point at it:
+    # volumes:
+    #   - /mnt/<pool>/apps/fog-signal-kiosk/jurisdictions.json:/usr/share/nginx/html/data/jurisdictions.json:ro

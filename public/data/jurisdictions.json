@@ -1,0 +1,842 @@
+{
+  "show": "default",
+  "note": "Pre-show jurisdiction dataset. One object per jurisdiction. Schema = Entity interface in src/utils/types.ts.",
+  "entities": [
+    {
+      "id": "long-beach-ca",
+      "type": "city",
+      "name": "City of Long Beach",
+      "state": "CA",
+      "county": "Los Angeles County",
+      "population": 451307,
+      "households": 165791,
+      "medianHomeValue": 712000,
+      "assessedValuation": 58400000000,
+      "nextElection": "Nov 2026",
+      "current": {
+        "generalFundRevenue": 695000000,
+        "revenuePerCapita": 1540,
+        "propertyTaxRate": 1.156,
+        "salesTaxRate": 10.25,
+        "utilityUsersTax": 5,
+        "transientOccupancy": 12,
+        "perCapitaDebt": 1240,
+        "recentMeasures": [
+          {
+            "year": 2022,
+            "name": "Measure US — Oil severance",
+            "result": "PASS",
+            "yes": 56.4
+          },
+          {
+            "year": 2020,
+            "name": "Measure A — Sales tax renewal",
+            "result": "PASS",
+            "yes": 71.4
+          },
+          {
+            "year": 2018,
+            "name": "Measure M — Utility revenue",
+            "result": "PASS",
+            "yes": 53.1
+          }
+        ]
+      },
+      "potential": {
+        "parcelTax": {
+          "rate": 96,
+          "parcels": 96400,
+          "gross": 9254400,
+          "modeledSupport": 64
+        },
+        "gobond": {
+          "amount": 250000000,
+          "rate": 18.5,
+          "modeledSupport": 62
+        },
+        "saleTax": {
+          "increment": 0.25,
+          "gross": 19600000,
+          "modeledSupport": 58
+        },
+        "comps": [
+          {
+            "jurisdiction": "Santa Monica",
+            "measure": "Measure GS — Real estate transfer",
+            "year": 2022,
+            "result": "PASS",
+            "yes": 53
+          },
+          {
+            "jurisdiction": "Anaheim",
+            "measure": "Measure J — Hotel TOT",
+            "year": 2024,
+            "result": "PASS",
+            "yes": 61.7
+          },
+          {
+            "jurisdiction": "Inglewood",
+            "measure": "Measure I — Parcel tax",
+            "year": 2020,
+            "result": "FAIL",
+            "yes": 51.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "anaheim-ca",
+      "type": "city",
+      "name": "City of Anaheim",
+      "state": "CA",
+      "county": "Orange County",
+      "population": 346824,
+      "households": 102204,
+      "medianHomeValue": 824000,
+      "assessedValuation": 52100000000,
+      "nextElection": "Nov 2026",
+      "current": {
+        "generalFundRevenue": 478000000,
+        "revenuePerCapita": 1378,
+        "propertyTaxRate": 1.08,
+        "salesTaxRate": 8.75,
+        "utilityUsersTax": 0,
+        "transientOccupancy": 15,
+        "perCapitaDebt": 980,
+        "recentMeasures": [
+          {
+            "year": 2024,
+            "name": "Measure J — TOT increase",
+            "result": "PASS",
+            "yes": 61.7
+          },
+          {
+            "year": 2022,
+            "name": "Measure H — Term limits",
+            "result": "PASS",
+            "yes": 67.2
+          }
+        ]
+      },
+      "potential": {
+        "parcelTax": {
+          "rate": 120,
+          "parcels": 78600,
+          "gross": 9432000,
+          "modeledSupport": 58
+        },
+        "gobond": {
+          "amount": 180000000,
+          "rate": 16.2,
+          "modeledSupport": 60
+        },
+        "saleTax": {
+          "increment": 0.5,
+          "gross": 31200000,
+          "modeledSupport": 55
+        },
+        "comps": [
+          {
+            "jurisdiction": "Costa Mesa",
+            "measure": "Measure Q — Sales tax",
+            "year": 2022,
+            "result": "PASS",
+            "yes": 58.4
+          },
+          {
+            "jurisdiction": "Garden Grove",
+            "measure": "Measure A — Sales tax",
+            "year": 2024,
+            "result": "PASS",
+            "yes": 64.1
+          }
+        ]
+      }
+    },
+    {
+      "id": "bloomington-mn",
+      "type": "city",
+      "name": "City of Bloomington",
+      "state": "MN",
+      "county": "Hennepin County",
+      "population": 89987,
+      "households": 39520,
+      "medianHomeValue": 348000,
+      "assessedValuation": 13200000000,
+      "nextElection": "Nov 2026",
+      "current": {
+        "generalFundRevenue": 122400000,
+        "revenuePerCapita": 1360,
+        "propertyTaxRate": 1.42,
+        "salesTaxRate": 7.525,
+        "utilityUsersTax": 0,
+        "transientOccupancy": 7,
+        "perCapitaDebt": 1410,
+        "recentMeasures": [
+          {
+            "year": 2023,
+            "name": "Local Option Sales Tax — Parks",
+            "result": "PASS",
+            "yes": 64.8
+          }
+        ]
+      },
+      "potential": {
+        "parcelTax": {
+          "rate": 0,
+          "parcels": 0,
+          "gross": 0,
+          "modeledSupport": 0
+        },
+        "gobond": {
+          "amount": 65000000,
+          "rate": 9.8,
+          "modeledSupport": 63
+        },
+        "saleTax": {
+          "increment": 0.5,
+          "gross": 7400000,
+          "modeledSupport": 67
+        },
+        "comps": [
+          {
+            "jurisdiction": "Edina",
+            "measure": "Local option sales tax",
+            "year": 2023,
+            "result": "PASS",
+            "yes": 68.2
+          },
+          {
+            "jurisdiction": "Maple Grove",
+            "measure": "Public safety bond",
+            "year": 2022,
+            "result": "PASS",
+            "yes": 61.4
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-paul-mn",
+      "type": "city",
+      "name": "City of Saint Paul",
+      "state": "MN",
+      "county": "Ramsey County",
+      "population": 311527,
+      "households": 121280,
+      "medianHomeValue": 286000,
+      "assessedValuation": 32400000000,
+      "nextElection": "Nov 2025",
+      "current": {
+        "generalFundRevenue": 348000000,
+        "revenuePerCapita": 1117,
+        "propertyTaxRate": 1.71,
+        "salesTaxRate": 9.875,
+        "utilityUsersTax": 0,
+        "transientOccupancy": 6,
+        "perCapitaDebt": 1620,
+        "recentMeasures": [
+          {
+            "year": 2023,
+            "name": "Sales Tax for Streets & Parks",
+            "result": "PASS",
+            "yes": 62.3
+          },
+          {
+            "year": 2020,
+            "name": "Library bond",
+            "result": "PASS",
+            "yes": 71.8
+          }
+        ]
+      },
+      "potential": {
+        "parcelTax": {
+          "rate": 0,
+          "parcels": 0,
+          "gross": 0,
+          "modeledSupport": 0
+        },
+        "gobond": {
+          "amount": 140000000,
+          "rate": 12.3,
+          "modeledSupport": 64
+        },
+        "saleTax": {
+          "increment": 0.5,
+          "gross": 18200000,
+          "modeledSupport": 60
+        },
+        "comps": [
+          {
+            "jurisdiction": "Minneapolis",
+            "measure": "Streets bond",
+            "year": 2022,
+            "result": "PASS",
+            "yes": 73.4
+          },
+          {
+            "jurisdiction": "Duluth",
+            "measure": "Sales tax — parks",
+            "year": 2024,
+            "result": "PASS",
+            "yes": 58.6
+          }
+        ]
+      }
+    },
+    {
+      "id": "long-beach-usd",
+      "type": "school",
+      "name": "Long Beach Unified School District",
+      "state": "CA",
+      "county": "Los Angeles County",
+      "population": 65800,
+      "enrollment": 65800,
+      "schools": 84,
+      "medianHomeValue": 712000,
+      "assessedValuation": 64200000000,
+      "nextElection": "Nov 2026",
+      "current": {
+        "generalFundRevenue": 1100000000,
+        "revenuePerStudent": 16720,
+        "propertyTaxShare": 0.34,
+        "basicAidStatus": false,
+        "perStudentDebt": 8240,
+        "recentMeasures": [
+          {
+            "year": 2016,
+            "name": "Measure E — $1.5B GO bond",
+            "result": "PASS",
+            "yes": 79.2
+          },
+          {
+            "year": 2008,
+            "name": "Measure K — $1.2B GO bond",
+            "result": "PASS",
+            "yes": 74.6
+          }
+        ]
+      },
+      "potential": {
+        "parcelTax": {
+          "rate": 198,
+          "parcels": 96400,
+          "gross": 19087200,
+          "modeledSupport": 71
+        },
+        "gobond": {
+          "amount": 1700000000,
+          "rate": 60,
+          "modeledSupport": 76
+        },
+        "saleTax": {
+          "increment": 0,
+          "gross": 0,
+          "modeledSupport": 0
+        },
+        "comps": [
+          {
+            "jurisdiction": "Santa Monica-Malibu USD",
+            "measure": "Measure SMS — Parcel tax",
+            "year": 2022,
+            "result": "PASS",
+            "yes": 71.4
+          },
+          {
+            "jurisdiction": "Pasadena USD",
+            "measure": "Measure O — $516M bond",
+            "year": 2020,
+            "result": "PASS",
+            "yes": 76
+          },
+          {
+            "jurisdiction": "ABC USD",
+            "measure": "Measure BB — $258M bond",
+            "year": 2022,
+            "result": "PASS",
+            "yes": 68.4
+          }
+        ]
+      }
+    },
+    {
+      "id": "anoka-hennepin",
+      "type": "school",
+      "name": "Anoka-Hennepin School District",
+      "state": "MN",
+      "county": "Anoka County",
+      "population": 38400,
+      "enrollment": 38400,
+      "schools": 53,
+      "medianHomeValue": 318000,
+      "assessedValuation": 28900000000,
+      "nextElection": "Nov 2026",
+      "current": {
+        "generalFundRevenue": 612000000,
+        "revenuePerStudent": 15940,
+        "propertyTaxShare": 0.21,
+        "basicAidStatus": false,
+        "perStudentDebt": 11200,
+        "recentMeasures": [
+          {
+            "year": 2022,
+            "name": "Operating levy renewal",
+            "result": "PASS",
+            "yes": 56.8
+          },
+          {
+            "year": 2017,
+            "name": "Capital bond — $249M",
+            "result": "FAIL",
+            "yes": 47.2
+          }
+        ]
+      },
+      "potential": {
+        "parcelTax": {
+          "rate": 0,
+          "parcels": 0,
+          "gross": 0,
+          "modeledSupport": 0
+        },
+        "gobond": {
+          "amount": 480000000,
+          "rate": 22.4,
+          "modeledSupport": 54
+        },
+        "saleTax": {
+          "increment": 0,
+          "gross": 0,
+          "modeledSupport": 0
+        },
+        "comps": [
+          {
+            "jurisdiction": "Rosemount-Apple Valley-Eagan",
+            "measure": "Operating + bond",
+            "year": 2023,
+            "result": "PASS",
+            "yes": 58.1
+          },
+          {
+            "jurisdiction": "Wayzata",
+            "measure": "$143M bond",
+            "year": 2022,
+            "result": "PASS",
+            "yes": 61.4
+          }
+        ]
+      }
+    },
+    {
+      "id": "minneapolis-ps",
+      "type": "school",
+      "name": "Minneapolis Public Schools",
+      "state": "MN",
+      "county": "Hennepin County",
+      "population": 28200,
+      "enrollment": 28200,
+      "schools": 67,
+      "medianHomeValue": 324000,
+      "assessedValuation": 41800000000,
+      "nextElection": "Nov 2025",
+      "current": {
+        "generalFundRevenue": 786000000,
+        "revenuePerStudent": 27870,
+        "propertyTaxShare": 0.28,
+        "basicAidStatus": false,
+        "perStudentDebt": 9800,
+        "recentMeasures": [
+          {
+            "year": 2020,
+            "name": "Operating levy increase",
+            "result": "PASS",
+            "yes": 73.5
+          }
+        ]
+      },
+      "potential": {
+        "parcelTax": {
+          "rate": 0,
+          "parcels": 0,
+          "gross": 0,
+          "modeledSupport": 0
+        },
+        "gobond": {
+          "amount": 320000000,
+          "rate": 14.6,
+          "modeledSupport": 67
+        },
+        "saleTax": {
+          "increment": 0,
+          "gross": 0,
+          "modeledSupport": 0
+        },
+        "comps": [
+          {
+            "jurisdiction": "St. Paul Public Schools",
+            "measure": "Operating levy",
+            "year": 2022,
+            "result": "PASS",
+            "yes": 72.1
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-county",
+      "type": "county",
+      "name": "Los Angeles County",
+      "state": "CA",
+      "population": 9663345,
+      "households": 3424651,
+      "medianHomeValue": 786000,
+      "assessedValuation": 1980000000000,
+      "nextElection": "Nov 2026",
+      "current": {
+        "generalFundRevenue": 9400000000,
+        "revenuePerCapita": 973,
+        "propertyTaxRate": 1.16,
+        "salesTaxRate": 9.5,
+        "perCapitaDebt": 1180,
+        "recentMeasures": [
+          {
+            "year": 2017,
+            "name": "Measure H — Homeless services",
+            "result": "PASS",
+            "yes": 69.3
+          },
+          {
+            "year": 2016,
+            "name": "Measure M — Transit",
+            "result": "PASS",
+            "yes": 71.1
+          },
+          {
+            "year": 2024,
+            "name": "Measure G — Governance reform",
+            "result": "PASS",
+            "yes": 51.2
+          }
+        ]
+      },
+      "potential": {
+        "parcelTax": {
+          "rate": 48,
+          "parcels": 2410000,
+          "gross": 115680000,
+          "modeledSupport": 62
+        },
+        "gobond": {
+          "amount": 2400000000,
+          "rate": 8.2,
+          "modeledSupport": 64
+        },
+        "saleTax": {
+          "increment": 0.25,
+          "gross": 412000000,
+          "modeledSupport": 59
+        },
+        "comps": [
+          {
+            "jurisdiction": "Alameda County",
+            "measure": "Children & families tax",
+            "year": 2020,
+            "result": "PASS",
+            "yes": 66.2
+          },
+          {
+            "jurisdiction": "San Mateo County",
+            "measure": "Transportation sales",
+            "year": 2018,
+            "result": "PASS",
+            "yes": 71.8
+          }
+        ]
+      }
+    },
+    {
+      "id": "hennepin-county",
+      "type": "county",
+      "name": "Hennepin County",
+      "state": "MN",
+      "population": 1281565,
+      "households": 511920,
+      "medianHomeValue": 358000,
+      "assessedValuation": 224000000000,
+      "nextElection": "Nov 2026",
+      "current": {
+        "generalFundRevenue": 2840000000,
+        "revenuePerCapita": 2216,
+        "propertyTaxRate": 1.32,
+        "salesTaxRate": 7.525,
+        "perCapitaDebt": 1340,
+        "recentMeasures": [
+          {
+            "year": 2023,
+            "name": "Public Safety Sales Tax",
+            "result": "PASS",
+            "yes": 61.4
+          }
+        ]
+      },
+      "potential": {
+        "parcelTax": {
+          "rate": 0,
+          "parcels": 0,
+          "gross": 0,
+          "modeledSupport": 0
+        },
+        "gobond": {
+          "amount": 600000000,
+          "rate": 16.4,
+          "modeledSupport": 63
+        },
+        "saleTax": {
+          "increment": 0.25,
+          "gross": 78000000,
+          "modeledSupport": 64
+        },
+        "comps": [
+          {
+            "jurisdiction": "Ramsey County",
+            "measure": "Library bond",
+            "year": 2022,
+            "result": "PASS",
+            "yes": 66.8
+          },
+          {
+            "jurisdiction": "Dakota County",
+            "measure": "Sales tax — transit",
+            "year": 2024,
+            "result": "PASS",
+            "yes": 58.4
+          }
+        ]
+      }
+    },
+    {
+      "id": "lb-fire",
+      "type": "special",
+      "name": "Long Beach Fire Protection District",
+      "state": "CA",
+      "population": 451307,
+      "households": 165791,
+      "parcels": 96400,
+      "serviceArea": "Long Beach + unincorporated",
+      "nextElection": "Nov 2026",
+      "current": {
+        "generalFundRevenue": 142000000,
+        "revenuePerCapita": 315,
+        "propertyTaxShare": 0.18,
+        "perCapitaDebt": 240,
+        "recentMeasures": [
+          {
+            "year": 2019,
+            "name": "Measure A — Fire facilities",
+            "result": "PASS",
+            "yes": 67.8
+          }
+        ]
+      },
+      "potential": {
+        "parcelTax": {
+          "rate": 156,
+          "parcels": 96400,
+          "gross": 15038400,
+          "modeledSupport": 69
+        },
+        "gobond": {
+          "amount": 95000000,
+          "rate": 7.2,
+          "modeledSupport": 65
+        },
+        "saleTax": {
+          "increment": 0,
+          "gross": 0,
+          "modeledSupport": 0
+        },
+        "comps": [
+          {
+            "jurisdiction": "Marin County Fire",
+            "measure": "Parcel tax renewal",
+            "year": 2022,
+            "result": "PASS",
+            "yes": 81.4
+          },
+          {
+            "jurisdiction": "Orange County Fire",
+            "measure": "Capital bond",
+            "year": 2020,
+            "result": "PASS",
+            "yes": 66.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "mwd",
+      "type": "special",
+      "name": "Metropolitan Water District",
+      "state": "CA",
+      "population": 19000000,
+      "serviceArea": "Southern California — 6 counties",
+      "nextElection": "Nov 2026",
+      "current": {
+        "generalFundRevenue": 1840000000,
+        "revenuePerCapita": 97,
+        "propertyTaxShare": 0.04,
+        "perCapitaDebt": 510,
+        "recentMeasures": [
+          {
+            "year": 2018,
+            "name": "Rate restructuring",
+            "result": "BOARD",
+            "yes": 0
+          }
+        ]
+      },
+      "potential": {
+        "parcelTax": {
+          "rate": 0,
+          "parcels": 0,
+          "gross": 0,
+          "modeledSupport": 0
+        },
+        "gobond": {
+          "amount": 1200000000,
+          "rate": 4.8,
+          "modeledSupport": 58
+        },
+        "saleTax": {
+          "increment": 0,
+          "gross": 0,
+          "modeledSupport": 0
+        },
+        "comps": [
+          {
+            "jurisdiction": "East Bay MUD",
+            "measure": "Water infrastructure bond",
+            "year": 2020,
+            "result": "PASS",
+            "yes": 64.1
+          }
+        ]
+      }
+    },
+    {
+      "id": "lbccd",
+      "type": "college",
+      "name": "Long Beach Community College District",
+      "state": "CA",
+      "population": 26800,
+      "parcels": 96400,
+      "enrollment": 26800,
+      "campuses": 2,
+      "medianHomeValue": 712000,
+      "assessedValuation": 64200000000,
+      "nextElection": "Nov 2026",
+      "current": {
+        "generalFundRevenue": 184000000,
+        "revenuePerStudent": 6870,
+        "propertyTaxShare": 0.31,
+        "perStudentDebt": 12400,
+        "recentMeasures": [
+          {
+            "year": 2016,
+            "name": "Measure LB — $850M GO bond",
+            "result": "PASS",
+            "yes": 67.4
+          }
+        ]
+      },
+      "potential": {
+        "parcelTax": {
+          "rate": 0,
+          "parcels": 0,
+          "gross": 0,
+          "modeledSupport": 0
+        },
+        "gobond": {
+          "amount": 980000000,
+          "rate": 24.8,
+          "modeledSupport": 64
+        },
+        "saleTax": {
+          "increment": 0,
+          "gross": 0,
+          "modeledSupport": 0
+        },
+        "comps": [
+          {
+            "jurisdiction": "Pasadena Area CCD",
+            "measure": "$565M bond",
+            "year": 2022,
+            "result": "PASS",
+            "yes": 68.9
+          },
+          {
+            "jurisdiction": "Cerritos CCD",
+            "measure": "$425M bond",
+            "year": 2020,
+            "result": "PASS",
+            "yes": 64.7
+          }
+        ]
+      }
+    },
+    {
+      "id": "pasadena-ccd",
+      "type": "college",
+      "name": "Pasadena Area Community College District",
+      "state": "CA",
+      "population": 24500,
+      "parcels": 88700,
+      "enrollment": 24500,
+      "campuses": 3,
+      "assessedValuation": 58900000000,
+      "nextElection": "Nov 2026",
+      "current": {
+        "generalFundRevenue": 162000000,
+        "revenuePerStudent": 6610,
+        "propertyTaxShare": 0.29,
+        "perStudentDebt": 14600,
+        "recentMeasures": [
+          {
+            "year": 2022,
+            "name": "Measure PCC — $565M bond",
+            "result": "PASS",
+            "yes": 68.9
+          }
+        ]
+      },
+      "potential": {
+        "parcelTax": {
+          "rate": 0,
+          "parcels": 0,
+          "gross": 0,
+          "modeledSupport": 0
+        },
+        "gobond": {
+          "amount": 720000000,
+          "rate": 19.4,
+          "modeledSupport": 62
+        },
+        "saleTax": {
+          "increment": 0,
+          "gross": 0,
+          "modeledSupport": 0
+        },
+        "comps": [
+          {
+            "jurisdiction": "Mt. San Antonio CCD",
+            "measure": "$594M bond",
+            "year": 2018,
+            "result": "PASS",
+            "yes": 66.4
+          }
+        ]
+      }
+    }
+  ]
+}
