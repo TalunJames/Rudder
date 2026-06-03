@@ -4,6 +4,7 @@ import type { EntityType } from '../../utils/types';
 import type { KioskConfig } from '../../App';
 import { ENTITY_TYPES } from '../../data/kioskData';
 import { FogSignalMark } from '../shared/Brand';
+import DataManager from './DataManager';
 
 const TYPE_LABEL: Record<EntityType, string> = {
   city: 'Cities',
@@ -115,6 +116,8 @@ export default function AdminPanel({
             </div>
           )}
         </section>
+
+        <DataManager />
 
         {/* Status */}
         <section className="admin-section">

@@ -1,50 +1,51 @@
 import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from 'react';
 import type { Entity } from '../utils/types';
+import type { DatasetMeta } from './dataset/types';
+import { dataService } from './DataService';
 
 type Status = 'loading' | 'ready' | 'error';
 
 interface JurisdictionsValue {
   entities: Entity[];
+  dataset: DatasetMeta | null;
   status: Status;
   retry: () => void;
 }
 
-const Ctx = createContext<JurisdictionsValue>({ entities: [], status: 'loading', retry: () => {} });
+const Ctx = createContext<JurisdictionsValue>({
+  entities: [],
+  dataset: null,
+  status: 'loading',
+  retry: () => {},
+});
 
-// Loads the backloaded per-show dataset from /public/data/jurisdictions.json
-// once at boot. The service worker (network-first) caches it for offline use at
-// the booth, and a new file can be dropped in between shows without a rebuild.
 export function JurisdictionsProvider({ children }: { children: ReactNode }) {
   const [entities, setEntities] = useState<Entity[]>([]);
+  const [dataset, setDataset] = useState<DatasetMeta | null>(null);
   const [status, setStatus] = useState<Status>('loading');
   const [tick, setTick] = useState(0);
 
   const retry = useCallback(() => setTick((t) => t + 1), []);
 
-  useEffect(() => {
-    let cancelled = false;
+  const load = useCallback(async () => {
     setStatus('loading');
-    fetch(`${import.meta.env.BASE_URL}data/jurisdictions.json`)
-      .then((r) => {
-        if (!r.ok) throw new Error(`HTTP ${r.status}`);
-        return r.json();
-      })
-      .then((data) => {
-        if (cancelled) return;
-        const list: Entity[] = Array.isArray(data) ? data : data?.entities ?? [];
-        if (!Array.isArray(list)) throw new Error('malformed dataset');
-        setEntities(list);
-        setStatus('ready');
-      })
-      .catch(() => {
-        if (!cancelled) setStatus('error');
-      });
-    return () => {
-      cancelled = true;
-    };
-  }, [tick]);
+    try {
+      const active = await dataService.getActiveDataset();
+      setEntities(active.entities);
+      setDataset(active.meta);
+      setStatus('ready');
+    } catch {
+      setStatus('error');
+    }
+  }, []);
 
-  return <Ctx.Provider value={{ entities, status, retry }}>{children}</Ctx.Provider>;
+  useEffect(() => {
+    void load();
+  }, [load, tick]);
+
+  useEffect(() => dataService.subscribe(() => setTick((t) => t + 1)), []);
+
+  return <Ctx.Provider value={{ entities, dataset, status, retry }}>{children}</Ctx.Provider>;
 }
 
 export function useJurisdictions(): JurisdictionsValue {
